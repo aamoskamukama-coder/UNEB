@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk - UNEB UACE 2026 Candidate Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav aria-label="Main Menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">UACE Timetable</a></li>
+        <li><a href="guidelines.html">Exam Guidelines</a></li>
+        <li><a href="helpdesk.html">Help Desk</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>UNEB Help Desk Enquiry Form</h2>
+      <p>
+        Fill in the form below to ask about paper dates, examination rules, or to report examination malpractice.
+        Fields marked with * are compulsory.
+      </p>
+
+      <p>
+        <a href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer" class="uneb-btn">UNEB SITE</a>
+      </p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Contact Details</legend>
+
+          <label for="fullname">Full Name *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g. Kato Brian" required>
+
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="e.g. katobrian@example.com" required>
+
+          <label for="phone">Telephone Number *</label>
+          <input type="tel" id="phone" name="phone" pattern="0[0-9]{9}" placeholder="e.g. 0772123456" required>
+
+          <label for="indexno">UACE Index Number *</label>
+          <!--
+            Pattern Explanation: U[0-9]{4}/[0-9]{3}
+            - U: Starts with uppercase letter U (for UACE candidate)
+            - [0-9]{4}: Followed by 4 digits representing the school/centre number (e.g. 0001)
+            - /: Separated by a forward slash
+            - [0-9]{3}: Ends with 3 digits representing the candidate number (e.g. 501)
+            Valid example: U0001/501
+          -->
+          <input type="text" id="indexno" name="indexno" pattern="U[0-9]{4}/[0-9]{3}"
+                 placeholder="e.g. U0001/501" title="Format: U followed by 4 digits, a slash, and 3 digits (e.g. U0001/501)" required>
+
+          <label for="district">District *</label>
+          <select id="district" name="district" required>
+            <option value="">-- Choose a District --</option>
+            <option value="kampala">Kampala</option>
+            <option value="wakiso">Wakiso</option>
+            <option value="gulu">Gulu</option>
+            <option value="mbarara">Mbarara</option>
+            <option value="mbale">Mbale</option>
+            <option value="jinja">Jinja</option>
+            <option value="other">Other</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Enquiry Information</legend>
+
+          <p><strong>Type of Person Asking: *</strong></p>
+          <input type="radio" id="person-candidate" name="person_type" value="Candidate" required>
+          <label for="person-candidate" class="inline">Candidate</label>
+
+          <input type="radio" id="person-parent" name="person_type" value="Parent">
+          <label for="person-parent" class="inline">Parent</label>
+
+          <input type="radio" id="person-school" name="person_type" value="School">
+          <label for="person-school" class="inline">School</label>
+
+          <p><strong>Topic of Enquiry:</strong></p>
+          <input type="checkbox" id="topic-dates" name="topic" value="Dates">
+          <label for="topic-dates" class="inline">Paper Dates &amp; Timetable</label><br>
+
+          <input type="checkbox" id="topic-items" name="topic" value="AllowedItems">
+          <label for="topic-items" class="inline">Items Allowed in Exam Room</label><br>
+
+          <input type="checkbox" id="topic-malpractice" name="topic" value="Malpractice">
+          <label for="topic-malpractice" class="inline">Report Malpractice</label>
+
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" rows="4" maxlength="500"
+                    placeholder="Type your question or report here..." required></textarea>
+
+          <p>
+            <button type="submit">Submit Enquiry</button>
+          </p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      Uganda National Examinations Board (UNEB), Plot 35 Martyrs Way, Ntinda, P.O. Box 7066, Kampala<br>
+      Phone: <a href="tel:+256800111427">0800-111-427</a> | Email: <a href="mailto:uneb@uneb.ac.ug">uneb@uneb.ac.ug</a>
+    </address>
+    <p>&copy; 2026 Uganda National Examinations Board (UNEB). All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
